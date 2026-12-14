@@ -1,2 +1,2 @@
 # chinese_chess
-Hi 
+My frist project
